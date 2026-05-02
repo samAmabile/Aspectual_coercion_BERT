@@ -1,0 +1,15 @@
+# --- Python / Environment ---
+.venv/
+__pycache__/
+
+# --- Data and Models ---
+# Block the large binary files (These are the "heavy" ones)
+models/*.pkl
+models/*.npy
+
+# Keep the human-readable data
+!*.txt
+!*.csv
+
+# --- OS Specific ---
+.DS_Store

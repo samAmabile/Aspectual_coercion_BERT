@@ -1,0 +1,31 @@
+text,label,category
+The ancient church stands on the hill.,present,posture
+The statue stands in the center of the square.,present,posture
+The village sits in a deep valley.,present,posture
+The teapot sits on the kitchen counter.,present,posture
+The ladder leans against the brick wall.,present,posture
+The old book lies on the dusty shelf.,present,posture
+A thick rug lies on the floor.,present,posture
+The heavy mirror hangs above the fireplace.,present,posture
+The fruit hangs from the low branches.,present,posture
+The empty house stands at the end of the road.,present,posture
+The man is standing on the street corner.,progressive,posture
+The waiter is standing by the door.,progressive,posture
+The student is sitting at the desk.,progressive,posture
+The children are sitting in a circle.,progressive,posture
+The painter is leaning against the fence.,progressive,posture
+The cat is lying on the sunny rug.,progressive,posture
+The patient is lying on the hospital bed.,progressive,posture
+The worker is hanging the sign on the wall.,progressive,posture
+The hiker is resting against the large rock.,progressive,posture
+The guard is standing at the entrance.,progressive,posture
+The athlete runs around the track.,present,dynamic
+The commuters walk to the station.,present,dynamic
+The swimmer swims across the pool.,present,dynamic
+The chef builds a massive tower of cake.,present,dynamic
+The carpenter builds a new wooden table.,present,dynamic
+The driver drives the car down the highway.,present,dynamic
+The children dance in the garden.,present,dynamic
+The woman eats her lunch in the park.,present,dynamic
+The boy kicks the ball over the fence.,present,dynamic
+The students write in their notebooks.,present,dynamic

@@ -1,0 +1,99 @@
+
+Category: inchoative | Label: suddenly
+------------------------------
+(0.5926, 0.1050) -> Suddenly the glass broke into pieces.
+(0.1525, 0.1206) -> The train arrived at the station finally.
+(0.4531, -0.1285) -> The engine stopped without warning.
+(0.5365, 0.0107) -> The light exploded in a shower of sparks.
+(0.3648, 0.1861) -> The fragile vase fell off the table.
+(0.1236, -0.0710) -> The runners began the race at noon.
+(0.1489, 0.1301) -> The old man died peacefully in his sleep.
+(0.4730, -0.0230) -> The bubble popped instantly.
+(0.2300, 0.1603) -> The prisoner escaped during the night.
+(0.5625, -0.2557) -> The storm broke after a long silence.
+(0.1864, 0.2374) -> The guests arrived at the front door.
+(0.4529, 0.0720) -> The window cracked from the heat.
+(0.4308, -0.0248) -> The balloon burst when it touched the pin.
+(0.2623, 0.0121) -> The fire started in the kitchen.
+(0.2268, 0.2677) -> Suddenly he sat down in frustration.
+(0.1205, 0.0860) -> She stood up the moment he entered.
+(0.3337, -0.1131) -> The car stopped at the red light.
+(0.2094, 0.0682) -> The plane landed on the runway.
+(0.3519, 0.1776) -> The mirror shattered on the floor.
+(0.3888, -0.0144) -> The alarm went off at six.
+(0.3576, 0.0748) -> He suddenly realized the truth.
+(0.4212, 0.0309) -> The door slammed shut in the wind.
+(0.3814, -0.1373) -> The sun disappeared behind the clouds.
+(0.3224, -0.1901) -> The tree fell during the hurricane.
+(0.5094, 0.0129) -> The music ended abruptly.
+(0.4893, -0.0809) -> The ice melted in the sun.
+(0.2125, -0.0834) -> The game started with a whistle.
+(0.5035, -0.0797) -> The bomb exploded in the desert.
+(0.3442, -0.1395) -> The project failed after one week.
+(0.3113, 0.1439) -> The child woke up suddenly.
+
+Category: posture | Label: present
+------------------------------
+(-0.1766, -0.3151) -> The red barn stands near the river.
+(-0.1706, -0.3960) -> The lighthouse stands on the rocky coast.
+(-0.0985, -0.3665) -> A large oak tree stands in the backyard.
+(-0.1066, -0.4037) -> The skyscraper stands tall against the sky.
+(-0.2108, -0.5293) -> The mountain range stands to the north.
+(-0.2027, 0.3936) -> The piano sits in the corner of the room.
+(-0.2654, -0.0446) -> The village sits at the foot of the hill.
+(-0.0558, 0.2627) -> The teapot sits on the stove.
+(-0.1449, 0.2924) -> The computer sits on the wooden desk.
+(-0.1282, 0.1437) -> The heavy bowl sits on the shelf.
+(0.0322, -0.4068) -> A thick fog hangs over the valley.
+(-0.1236, -0.1260) -> The chandelier hangs from the ceiling.
+(-0.2219, -0.0956) -> The colorful painting hangs on the wall.
+(-0.0240, -0.2618) -> The moss hangs from the tree branches.
+(-0.0504, -0.1536) -> The wet laundry hangs on the line.
+(-0.2110, -0.1086) -> The ladder leans against the garage.
+(-0.2664, 0.0314) -> The bicycle leans against the brick wall.
+(-0.2590, 0.0273) -> The broom leans in the corner.
+(-0.3362, -0.2137) -> A shovel leans against the fence.
+(-0.1873, 0.1116) -> The mirror leans on the mantel.
+(-0.0772, 0.1582) -> The rug lies on the hardwood floor.
+(-0.1406, -0.3802) -> The valley lies between two peaks.
+(-0.0460, -0.0407) -> The old map lies on the table.
+(-0.1092, -0.2450) -> A layer of snow lies on the field.
+(-0.0885, -0.1340) -> The shadow lies across the path.
+(0.0875, 0.2870) -> The empty box sits in the hallway.
+(-0.0221, -0.3169) -> The ancient ruins stand in the desert.
+(-0.0065, 0.2513) -> The clock sits on the nightstand.
+(-0.2298, -0.2985) -> The sculpture stands in the garden.
+(-0.1376, 0.1126) -> The trophy sits on the mantelpiece.
+
+Category: posture | Label: progressive
+------------------------------
+(-0.1302, -0.1758) -> The man is standing at the bus stop.
+(-0.2549, -0.2472) -> The guard is standing by the vault.
+(-0.2361, -0.0815) -> The teacher is standing at the chalkboard.
+(-0.2635, -0.2145) -> The soldier is standing at attention.
+(-0.2258, -0.0401) -> The performer is standing center stage.
+(-0.3044, 0.1513) -> The woman is sitting on the park bench.
+(-0.1356, 0.2104) -> The cat is sitting on the windowsill.
+(-0.2467, 0.3005) -> The judge is sitting on the bench.
+(-0.1036, 0.4338) -> The passengers are sitting in the lounge.
+(-0.1385, 0.4021) -> The baby is sitting on the floor.
+(-0.2277, 0.0266) -> The mechanic is leaning over the engine.
+(-0.3320, 0.1394) -> The teenager is leaning against the locker.
+(-0.3457, 0.0709) -> The coach is leaning on the dugout rail.
+(-0.3420, 0.0795) -> The chef is leaning against the counter.
+(-0.2798, 0.3721) -> The student is leaning back in the chair.
+(-0.1779, 0.0619) -> The dog is lying on the porch.
+(-0.1487, 0.4627) -> The patient is lying on the exam table.
+(-0.1518, 0.1795) -> The swimmer is lying on the towel.
+(-0.2563, 0.0409) -> The hiker is lying in the hammock.
+(-0.1769, -0.0920) -> The lion is lying in the tall grass.
+(-0.1206, -0.1276) -> The worker is hanging the banner now.
+(-0.1594, 0.0072) -> The child is hanging from the monkey bars.
+(-0.2676, -0.0928) -> The artist is hanging a new canvas.
+(-0.2069, -0.1005) -> The gardener is hanging the flower pot.
+(-0.2911, 0.1814) -> The athlete is resting on the sideline.
+(-0.2049, 0.0019) -> The tired hiker is resting on a log.
+(-0.1198, -0.0405) -> The bird is resting on the wire.
+(-0.2837, 0.1242) -> The singer is leaning into the microphone.
+(-0.1478, 0.4054) -> The traveler is sitting on their suitcase.
+(-0.1961, -0.2296) -> The officer is standing near the car.

@@ -1,0 +1,5 @@
+Category             | Base Sim to Dynamic
+---------------------------------------------
+animate_posture      | 0.3536
+inanimate_posture    | 0.4590
+inchoative           | 1.0000

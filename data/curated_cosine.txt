@@ -1,0 +1,2 @@
+Similarity of Progressive Posture to Inchoative (Dynamic) Baseline: 0.1896
+Similarity of Progressive Posture to Stative Baseline: 0.5286

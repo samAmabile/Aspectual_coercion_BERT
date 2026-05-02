@@ -1,0 +1,39 @@
+
+Category: dynamic | Label: present
+------------------------------
+(-0.0581, -0.3710) -> The athlete runs around the track.
+(-0.2603, -0.1211) -> The commuters walk to the station.
+(-0.2079, -0.2800) -> The swimmer swims across the pool.
+(0.1133, 0.2421) -> The chef builds a massive tower of cake.
+(0.1077, 0.2631) -> The carpenter builds a new wooden table.
+(0.0154, -0.1384) -> The driver drives the car down the highway.
+(-0.5444, -0.1071) -> The children dance in the garden.
+(-0.3648, -0.2728) -> The woman eats her lunch in the park.
+(-0.1020, -0.3577) -> The boy kicks the ball over the fence.
+(-0.5301, 0.2395) -> The students write in their notebooks.
+
+Category: posture | Label: present
+------------------------------
+(0.1969, -0.0230) -> The ancient church stands on the hill.
+(0.2095, -0.1197) -> The statue stands in the center of the square.
+(-0.2143, 0.1834) -> The village sits in a deep valley.
+(0.0042, 0.1448) -> The teapot sits on the kitchen counter.
+(0.2846, 0.1439) -> The ladder leans against the brick wall.
+(-0.0573, 0.4576) -> The old book lies on the dusty shelf.
+(0.2194, 0.4407) -> A thick rug lies on the floor.
+(0.2692, 0.3128) -> The heavy mirror hangs above the fireplace.
+(0.0674, -0.0350) -> The fruit hangs from the low branches.
+(0.1878, -0.0865) -> The empty house stands at the end of the road.
+
+Category: posture | Label: progressive
+------------------------------
+(0.3590, -0.3550) -> The man is standing on the street corner.
+(0.1236, -0.2911) -> The waiter is standing by the door.
+(-0.3573, 0.2268) -> The student is sitting at the desk.
+(-0.5822, 0.0325) -> The children are sitting in a circle.
+(0.2616, -0.2615) -> The painter is leaning against the fence.
+(0.2184, 0.4056) -> The cat is lying on the sunny rug.
+(0.0354, 0.2902) -> The patient is lying on the hospital bed.
+(0.2804, -0.0540) -> The worker is hanging the sign on the wall.
+(0.1363, -0.0603) -> The hiker is resting against the large rock.
+(0.1886, -0.4488) -> The guard is standing at the entrance.
