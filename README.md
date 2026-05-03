@@ -17,7 +17,7 @@ The project measures two primary forces within the vector space:
 * **Aspectual Displacement:** The movement of a sentence toward the "Dynamic Pole" (measuring constructional success).
 
 ### Results Summary
-Our analysis identifies a consistent **"Up and Left"** vector shift (visualized via PCA) across diverse lexical roots. 
+Analysis identifies a consistent **"Up and Left"** vector shift (visualized via PCA) across diverse lexical roots. 
 
 | Metric | Curated Pairs | Brown Corpus | Penn Treebank |
 | :--- | :--- | :--- | :--- |
@@ -25,9 +25,9 @@ Our analysis identifies a consistent **"Up and Left"** vector shift (visualized 
 | **Avg. Displacement**| **0.45** | **0.68** | **0.14** |
 
 ### Findings
-* **Constructional Primacy:** The parallel shift in paired data provides empirical evidence that constructions are independent carriers of meaning (semiotic signs).
-* **Aspectual Dilation:** Inchoative verbs show a negative delta toward the punctual pole, mathematically representing the "stretching" of a punctual point into a durative process.
-* **Subject-Construction Interaction:** We find measurable differences in coercion magnitude based on subject animacy, supporting usage-based models of cognitive semantics.
+* **Effects of Progressive Operator:** The parallel shift resulting from progressive construction in paired data provides empirical evidence that constructions are independent carriers of meaning.
+* **Aspectual Dilation:** Inchoative verbs show consistent distance from the punctual mean, mathematically representing the "stretching" of a punctual point into a durative process.
+* **Subject-Construction Interaction:** Detected measurable differences in magnitude of coercion based on subject animacy, supporting usage-based models of cognitive semantics.s
 
 ### Technical Stack
 * **Language:** Python 3.12
